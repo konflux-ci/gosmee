@@ -5,7 +5,7 @@
 
 ARG GOSMEE_VERSION=v0.32.1
 
-FROM registry.access.redhat.com/ubi10/go-toolset@sha256:b9f867772f02ef0c8167b1ac327b615c9c6b06be16f5a42ea322597633d1d25e AS builder
+FROM registry.access.redhat.com/ubi10/go-toolset@sha256:8ebb0f0fd256f9185fcdfd896210cbf79f7656c1bd30a4159ec7d8d66c6c1b6b AS builder
 
 ARG GOSMEE_VERSION
 ARG TARGETARCH
