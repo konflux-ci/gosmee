@@ -23,7 +23,7 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=${TARGETARCH} \
 # ubi-micro omits grep/awk entirely, which breaks the smee-sidecar liveness
 # probe (check-smee-health.sh) deterministically. ubi-minimal keeps the same
 # hermeticity (binary is still built in the separate go-toolset stage above).
-FROM registry.access.redhat.com/ubi10/ubi-minimal@sha256:d63890a635f8f19177bce1775f74f587a47f4456844f1392456c4e3673a48753
+FROM registry.access.redhat.com/ubi10/ubi-minimal@sha256:aebb7daff686a9f738ef94f0727a933de3280ecece334b0c235bbeffe8824332
 
 ARG GOSMEE_VERSION
 
